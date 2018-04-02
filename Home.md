@@ -44,6 +44,7 @@ End-to-end tests are run via [Protractor](https://angular.github.io/protractor/)
 
 ### Additional Commands
 * [ng new](new)
+* [ng add](add)
 * [ng serve](serve)
 * [ng generate](generate)
 * [ng lint](lint)
