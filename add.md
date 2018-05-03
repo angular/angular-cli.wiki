@@ -1,8 +1,9 @@
-`ng add <package>` is a command that will apply schematics-based transforms to your project.
+<!-- Links in /docs/documentation should NOT have \`.md\` at the end, because they end up in our wiki at release. -->
 
-Some examples:
+# ng add
 
-* `ng add @angular/material2/layouts/master-detail`
-* `ng add nativescript`
+## Overview
+Add support for a library to your project.
 
-The CLI will download the specified package (via npm name resolution) without adding it to your local `package.json` and execute the `ng-add` schematic, if found.
+## Options
+None.
