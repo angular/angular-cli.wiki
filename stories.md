@@ -2,7 +2,7 @@
 
 # Stories describing how to do more with the CLI
 
- - [1.0 Update](stories/1.0-update)
+ - [1.0 Update](stories-1.0-update)
  - [App Shell](stories-app-shell)
  - [Asset Configuration](stories-asset-configuration)
  - [Autocompletion](stories/autocompletion)
