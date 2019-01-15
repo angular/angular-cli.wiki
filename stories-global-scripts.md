@@ -1,3 +1,5 @@
+*Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/workspace-config) and [here](https://angular.io/guide/using-libraries).*
+
 # Global scripts
 
 You can add Javascript files to the global scope via the `scripts` option inside your
