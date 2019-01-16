@@ -1,3 +1,6 @@
+**This v6 page is no longer being maintained. See current documentation [here](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use).**
+
+
 <!-- Links in /docs/documentation should NOT have `.md` at the end, because they end up in our wiki at release. -->
 
 # Include [Font Awesome](https://fontawesome.com/)
