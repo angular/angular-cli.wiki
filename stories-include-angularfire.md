@@ -1,4 +1,4 @@
-**This v6 page is no longer being maintained. See current documentation [here](https://github.com/angular/angularfire2/blob/master/README.md).
+**This v6 page is no longer being maintained. See current documentation [here](https://github.com/angular/angularfire2/blob/master/README.md).**
 
 <!-- Links in /docs/documentation should NOT have `.md` at the end, because they end up in our wiki at release. -->
 
