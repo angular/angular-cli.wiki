@@ -1,3 +1,5 @@
+**Documentation below is for CLI version 6. For version 7 see [here](https://angular.io/guide/using-libraries).**
+
 # Global Library Installation
 
 Some javascript libraries need to be added to the global scope and loaded as if
