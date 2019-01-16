@@ -1,3 +1,5 @@
+**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.aio/guide/file-structure) and [here](https://angular.aio/cli/generate#application).**
+
 # Multiple Apps integration
 
 Angular CLI supports multiple applications within one project.
