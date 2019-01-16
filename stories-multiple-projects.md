@@ -1,4 +1,4 @@
-**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/cli/generate#application) and [here](https://angular.io/guide/file-structure).
+**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/cli/generate#application) and [here](https://angular.io/guide/file-structure).**
 
 # Multiple Projects
 
