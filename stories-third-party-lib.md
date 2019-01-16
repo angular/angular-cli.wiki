@@ -1,3 +1,5 @@
+**Documentation below is for CLI version 6. For version 7 see [here](https://angular.io/guide/using-libraries).**
+
 # 3rd Party Library Installation
 
 Simply install your library via `npm install lib-name --save` and import it in your code.
