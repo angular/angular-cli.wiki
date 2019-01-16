@@ -1,3 +1,5 @@
+**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/workspace-config).**
+
 # Global styles
 
 The `styles.css` file allows users to add global styles and supports
