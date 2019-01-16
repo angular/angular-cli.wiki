@@ -1,3 +1,5 @@
+**Documentation below is for CLI version 6. For version 7 see [here](https://angular.io/guide/workspace-config#additional-build-and-test-options).**
+
 # CSS Preprocessor integration
 
 Angular CLI supports all major CSS preprocessors:
