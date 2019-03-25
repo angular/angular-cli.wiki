@@ -1,4 +1,4 @@
-**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.aio/guide/file-structure) and [here](https://angular.aio/cli/generate#application).**
+**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/file-structure) and [here](https://angular.io/cli/generate#application).**
 
 # Multiple Apps integration
 
