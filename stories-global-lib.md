@@ -1,4 +1,4 @@
-**Documentation below is for CLI version 6. For version 7 see [here](https://angular.io/guide/using-libraries).**
+**This content applies to v6 and is no longer being maintained. For v7 and later, see current documentation [here](https://angular.io/guide/using-libraries).**
 
 # Global Library Installation
 
