@@ -1,4 +1,4 @@
-**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/workspace-config) (scripts and assets) and [here](https://angular.io/guide/using-libraries)(libraries).**
+**This content applies to v6. It is now deprecated and is no longer being maintained. For v7 and later, see current documentation [here](https://angular.io/guide/workspace-config) (scripts and assets) and [here](https://angular.io/guide/using-libraries)(libraries).**
 
 # Global scripts
 
