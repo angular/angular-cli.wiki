@@ -1,6 +1,7 @@
 # Project assets
 
-** This v6 page is no longer being maintained. See current documentation [here](https://angular.io/guide/file-structure#app-source-folder) and [here](https://angular.io/guide/workspace-config#additional-build-and-test-options).**
+**This content applies to v6 and is no longer being maintained. For v7 and later, see current documentation
+ [here](https://angular.io/guide/file-structure#app-source-folder) and [here](https://angular.io/guide/workspace-config#additional-build-and-test-options).**
 
 You use the `assets` array inside the build target in `angular.json` to list files or folders
 you want to copy as-is when building your project. if you think you need to exclude files, 
