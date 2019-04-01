@@ -1,6 +1,7 @@
 <!-- Links in /docs/documentation should NOT have \`.md\` at the end, because they end up in our wiki at release. -->
 
-**This v6 page is no longer being maintained. See current documentation [here](https://angular.io/guide/app-shell).** 
+**This content applies to v6 and is no longer being maintained. For v7 and later, see current documentation [here](https://angular.io/guide/app-shell).** 
+
 # App shell
 
 App shell is a way to render a portion of your application via a route at build time. This gives users a meaningful first paint of your application because the browser does not need to initialize any JavaScript, just rendering the HTML.
