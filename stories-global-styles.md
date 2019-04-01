@@ -1,4 +1,4 @@
-**Documentation below is deprecated and we no longer accept PRs to improve this. The new documentation is available [here](https://angular.io/guide/workspace-config).**
+**This content applies to v6 and is no longer being maintained. For v7 and later, see current documentation [here](https://angular.io/guide/workspace-config).**
 
 # Global styles
 
