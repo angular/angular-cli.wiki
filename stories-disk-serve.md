@@ -1,3 +1,5 @@
+**This content applies to v6 and is no longer being maintained. For v7 and later, see current documentation [here](https://angular.io/guide/deployment#building-and-serving-from-disk).**
+
 # Serve from Disk
 
 The CLI supports running a live browser reload experience to users by running `ng serve`. This will compile the application upon file saves and reload the browser with the newly compiled application. This is done by hosting the application in memory and serving it via [webpack-dev-server](https://webpack.js.org/guides/development/#webpack-dev-server).
